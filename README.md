@@ -2,6 +2,8 @@
 
 Practise a **group discussion (GD)** out loud against five AI participants, then get a scorecard and the full transcript.
 
+**Try it:** [ai-gd-assistant.vercel.app](https://ai-gd-assistant.vercel.app)
+
 GD Arena is a web app. The browser provides speech-to-text and the voices for free, and the Claude API runs the participants and the scoring.
 
 ## How a GD works
